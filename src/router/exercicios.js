@@ -3,9 +3,9 @@ import Controller from "../controllers/exercicios.js"
 
 const router = express.Router()
 
-router.post("/somar", Controller.Subtrair)
-router.post("/subtrair", Controller.subtrair)
-router.post("/multiplicar", Controller.Somar)
-router.post("/dividir", Controller.Dividir)
+router.post("/somar", Controller.Somar.bind(Controller))
+router.post("/subtrair", Controller.Subtrair.bind(Controller))
+router.post("/multiplicar", Controller.Multiplicar.bind(Controller))
+router.post("/dividir", Controller.Dividir.bind(Controller))
 
-export router
+export default router

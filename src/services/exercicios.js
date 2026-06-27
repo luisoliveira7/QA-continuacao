@@ -14,6 +14,14 @@ class Service {
     Dividir(num1, num2) {
         return num1 / num2;
     }
+
+    Potencia(num1, num2) {
+        return Math.pow(num1, num2);
+    }
+
+    Raiz(num1, num2) {
+        return Math.pow(num1, 1 / num2);
+    }
 }
 
 export default new Service()
